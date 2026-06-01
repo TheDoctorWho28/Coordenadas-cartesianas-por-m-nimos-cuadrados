@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Clase_Potencial
+comment1.params=_n\ _slny\ _slnx\ _slnxlny\ _slnx2\ _slny2\ _ds
+comment1.target=Clase_Potencial(int,\ double,\ double,\ double,\ double,\ double,\ double)
+comment2.params=_n_
+comment2.target=void\ setN(int)
+comment3.params=
+comment3.target=void\ setA()
+comment4.params=
+comment4.target=void\ setR()
+comment5.params=
+comment5.target=void\ seta()
+comment6.params=
+comment6.target=void\ setB()
+comment7.params=
+comment7.target=double\ getR()
+comment8.params=
+comment8.target=double\ geta()
+comment9.params=
+comment9.target=double\ getB()
+numComments=10
