@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Clase_Cuadratica
+comment1.params=_n\ _sx\ _sx2\ _sy\ _sxy\ _sx3\ _sx4\ _sx2y
+comment1.target=Clase_Cuadratica(int,\ double,\ double,\ double,\ double,\ double,\ double,\ double)
+comment2.params=
+comment2.target=double\ getA()
+comment3.params=
+comment3.target=double\ getB()
+comment4.params=
+comment4.target=double\ getC()
+numComments=5

@@ -1,0 +1,107 @@
+//Programa para cargar un Vector con números aleatorios
+import java.io.*;
+import java.util.*;
+import static java.lang.System.out;
+
+public class INTERFAZ{
+
+    public static void main(String args[]) throws java.io.IOException{
+
+        //lectura de numeros desde el taclado
+        Scanner LeerTeclado = new Scanner(System.in);
+        //varible para el calculo del promedio del vector y el promedio
+        int n=0;
+        int M=0;
+        
+        
+        while(true){
+                //__________________________________________________________________________________________________
+                n=Lectura_Entero("\n\n Cuantos datos desea ingresar ");
+                M=n;
+                float VX[]=new float [n];
+                float VY[]=new float [n];
+                for(int i=0; i<n; i++){
+                   System.out.print("\n	Coordenada #"+(i+1)+"\n\n");
+                   VX[i]=Lectura_Flotante("  Coordenada X: ");
+                   VY[i]=Lectura_Flotante("  Coordenada Y: ");
+                }
+                System.out.println("\n		    Coordenadas");
+                for(int i=0; i<n; i++){
+                  System.out.println("\n		["+VX[i]+","+VY[i]+"] ");
+                }
+                float Grafica[][] = new float [n][n];
+                for(int i=0; i<n; i++){
+                	System.out.print("\n["+(M)+"]");
+                	M--;
+	                for(int j=0; j<n; j++){
+	                	
+	                	System.out.print("000");
+	                }
+	                
+        		}
+        		System.out.print("\n");
+                for(int i=0; i<=n; i++){
+                
+                	System.out.print("["+(i)+"]");
+                	/*if(i==n)
+                		System.out.print("["+(i+1)+"]");
+                	}*/
+                	
+                }
+                System.out.println("\n\nLa funcion que resulta en base a los datos que se me proporciono es \n \n		f(x)=Ax^2+Bx+C");
+        }
+    }
+    public static int Lectura_Entero(String TxtMsg) throws java.io.IOException{     
+        String dato_Leido;
+        int dato_Int;       
+        BufferedReader leer_Teclado = new BufferedReader(new InputStreamReader(System.in));
+        while(true){
+            System.out.print("\n"+TxtMsg);
+            dato_Leido = leer_Teclado.readLine();
+            if(dato_Leido.equalsIgnoreCase("Exit")) {
+                out.println("\n\n Gracias por participar, que tenga buen dia ");
+                System.exit(0);
+            }
+            //Integer.parseInt
+            try{
+                dato_Int=Integer.parseInt(dato_Leido);
+                if(dato_Int<=0){
+                    System.out.println("-----------------------------------------------------------");
+                    System.out.println("		No Pueden Introducirse Números Menores O Iguales A Cero");
+                    System.out.println("-----------------------------------------------------------"); 
+                    continue;
+                }
+                
+                return dato_Int;
+            }
+            catch(NumberFormatException e){
+                System.out.println("-----------------------------------------------------------");
+                System.out.println("		Ingrese solo numeros reales y enteros");
+                System.out.println("-----------------------------------------------------------");
+            }
+        }
+    }
+    public static float Lectura_Flotante(String TxtMsg) throws java.io.IOException{     
+        String dato_Leido;
+        float dato_double;       
+        BufferedReader leer_Teclado = new BufferedReader(new InputStreamReader(System.in));
+        while(true){
+            System.out.print(TxtMsg);
+            dato_Leido = leer_Teclado.readLine();
+            if(dato_Leido.equalsIgnoreCase("Exit")) {
+                out.println("\n\n Gracias por participar, que tenga buen dia ");
+                System.exit(0);
+            }
+            //Integer.parseInt
+            try{
+                dato_double=Float.parseFloat(dato_Leido);
+                return dato_double;
+            }
+            catch(NumberFormatException e){
+                System.out.println("-----------------------------------------------------------");
+                System.out.println("		Ingrese solo numeros reales");
+                System.out.println("-----------------------------------------------------------");
+            }
+        }
+    }
+}

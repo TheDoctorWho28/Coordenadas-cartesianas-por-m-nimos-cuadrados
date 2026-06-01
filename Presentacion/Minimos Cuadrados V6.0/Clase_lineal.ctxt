@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Clase_lineal
+comment1.params=_n\ _sxx\ _syy\ _sxy\ _sx\ _sy
+comment1.target=Clase_lineal(int,\ double,\ double,\ double,\ double,\ double)
+comment2.params=
+comment2.target=double\ getA()
+comment3.params=
+comment3.target=double\ getB()
+comment4.params=
+comment4.target=double\ getR()
+numComments=5

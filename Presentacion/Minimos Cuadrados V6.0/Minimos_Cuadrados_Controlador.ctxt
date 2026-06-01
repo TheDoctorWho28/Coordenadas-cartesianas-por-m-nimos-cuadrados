@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Minimos_Cuadrados_Controlador
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment10.params=n\ sx\ sxx\ slny\ sxlny\ slny2
+comment10.target=void\ FunExp(int,\ double,\ double,\ double,\ double,\ double)
+comment11.params=n\ slny\ slnx\ slnxlny\ slnx2\ slny2
+comment11.target=void\ FunLog(int,\ double,\ double,\ double,\ double,\ double)
+comment2.params=TxtMsg
+comment2.target=int\ Lectura_Entero(java.lang.String)
+comment3.params=TxtMsg
+comment3.target=double\ Lectura_Flotante(java.lang.String)
+comment4.params=
+comment4.target=void\ TITULO()
+comment5.params=
+comment5.target=void\ BORRADO_PANTALLA()
+comment6.params=MLS
+comment6.target=void\ ESPERA(int)
+comment7.params=TxtMsg
+comment7.target=void\ RTITULO(java.lang.String)
+comment8.params=N\ SXX\ SYY\ SXY\ SX\ SY
+comment8.target=void\ FunLineal(int,\ double,\ double,\ double,\ double,\ double)
+comment9.params=N\ SX\ SXX\ SY\ SXY\ SX3\ SX4\ SX2Y
+comment9.target=void\ FunCuadratico(int,\ double,\ double,\ double,\ double,\ double,\ double,\ double)
+numComments=12

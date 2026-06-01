@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Clase_Exponencial
+comment1.params=_n\ _sx\ _sxx\ _slny\ _sxlny\ _slny2
+comment1.target=Clase_Exponencial(int,\ double,\ double,\ double,\ double,\ double)
+comment2.params=
+comment2.target=double\ getA()
+comment3.params=
+comment3.target=double\ geta()
+comment4.params=
+comment4.target=double\ getB()
+numComments=5
